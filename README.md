@@ -92,6 +92,6 @@ BARCODES_TOKEN=... cargo test -- --ignored      # calls the API (4 calls)
 
 ## Other languages
 
-[Go](https://github.com/disable-0001/barcodes-gg-go), [PHP](https://github.com/disable-0001/barcodes-gg-php), [Ruby](https://github.com/disable-0001/barcodes-gg-ruby), [TypeScript](https://github.com/Murked/barcodes-js-sdk), [Python and Node.js examples](https://github.com/disable-0001/ebay-sold-prices-api), [MCP server for Claude, ChatGPT and Cursor](https://github.com/disable-0001/barcodes-gg-mcp).
+[Python](https://github.com/disable-0001/barcodes-gg-python), [Ruby](https://github.com/disable-0001/barcodes-gg-ruby), [Go](https://github.com/disable-0001/barcodes-gg-go), [PHP](https://github.com/disable-0001/barcodes-gg-php), [Dart and Flutter](https://github.com/disable-0001/barcodes-gg-dart), [TypeScript](https://github.com/Murked/barcodes-js-sdk), [MCP server for Claude, ChatGPT and Cursor](https://github.com/disable-0001/barcodes-gg-mcp).
 
 MIT license. The marketplace names belong to their owners. Barcodes.gg is not connected to them.
