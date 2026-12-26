@@ -1,0 +1,16 @@
+[package]
+name = "barcodes-gg"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.71"
+description = "Barcode lookup (UPC, EAN, GTIN), sneaker resale prices per size and eBay sold prices. Client for the Barcodes.gg API with offline GTIN functions."
+license = "MIT"
+repository = "https://github.com/disable-0001/barcodes-gg-rust"
+homepage = "https://barcodes.gg/barcode-lookup-api"
+readme = "README.md"
+keywords = ["barcode", "upc", "gtin", "ebay", "sneakers"]
+categories = ["api-bindings"]
+
+[dependencies]
+serde_json = "1"
+ureq = { version = "2.12", features = ["json"] }
